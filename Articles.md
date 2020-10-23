@@ -9,5 +9,7 @@
 
 [MDN web docs의 Javascript](https://developer.mozilla.org/ko/docs/Web/JavaScript/)
 
+## Go
+[An Introduction to Programming in Go 한글 번역](http://www.codingnuri.com/golang-book/index.html) - 원문 : [An Introduction to Programming in Go](https://www.golang-book.com/books/intro)
 ## Embedded
 [라즈베리 파이 문서](https://wikidocs.net/book/483)
